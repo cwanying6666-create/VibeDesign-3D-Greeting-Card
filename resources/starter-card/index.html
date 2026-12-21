@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>3D 立体贺卡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Mountains+of+Christmas:wght@400;700&family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./card.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="world" aria-label="3D Pop-Up Greeting Card"></canvas>
+
+  <div id="cardHeading" class="card-heading hidden">
+    <h1 id="cardHeadingText">爱你的人寄来一张圣诞贺卡</h1>
+  </div>
+
+  <button id="audioFloatBtn" class="audio-float-btn hidden" type="button" aria-label="切换背景音乐">
+    <span id="audioFloatIcon">♪</span>
+    <span id="audioFloatLabel">播放配乐</span>
+  </button>
+
+  <div id="coverHint" class="cover-hint hidden" aria-hidden="true">
+    <span class="cover-hint-arrow">↑</span>
+    <span>向上轻掀封面</span>
+  </div>
+
+  <div id="actionBar" class="action-bar">
+    <button id="btnUnseal" class="unseal-pill hidden" type="button">拆开信封</button>
+  </div>
+
+  <script type="module" src="./js/card-app.js"></script>
+</body>
+</html>
