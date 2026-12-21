@@ -1,5 +1,5 @@
 ---
-name: popup-card-atelier
+name: vibedesign-3d-greeting-card
 description: >-
   Turn any flat 2D illustration—or generate a fresh 3:4 illustration from a
   user's text prompt styled after 3 built-in visual style references—into a
@@ -13,7 +13,7 @@ description: >-
   greeting card.
 ---
 
-# 3D 立体贺卡工坊（`popup-card-atelier`）
+# VibeDesign · 3D Greeting Card（`vibedesign-3d-greeting-card`）
 
 将任意一张平面插画，按**严格的纸艺拆层规范 + 锁定视觉模板 + 分步确认工作流**，制作成 **1 个开箱即用的独立 3D 立体贺卡 HTML**（`index.html` + `assets/`），而非复杂的 DIY 编辑网站。
 
