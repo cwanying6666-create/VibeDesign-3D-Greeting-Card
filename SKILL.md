@@ -34,6 +34,7 @@ description: >-
 | [references/centerpieces.md](./references/centerpieces.md) | 4 套锁定 3D 主角骨架与安全坐标区（壁炉/建筑盒、圆桌、沙发/柜子、三层立牌网格） | Stage 2 & Stage 3 |
 | [references/asset-pipeline.md](./references/asset-pipeline.md) | 标准尺寸、拆层判断标准与无损抠图规范 | Stage 1–3 |
 | [references/checklist.md](./references/checklist.md) | **P0 阻断门禁 + P1 体验校验清单**（交付前必须逐条通过） | Stage 3 & Stage 4a |
+| [scripts/fetch-assets.py](./scripts/fetch-assets.py) | 首次运行自动补齐图片/配乐资源（当通过小红书 Red Skill 等仅保留文本的平台安装时自动从 GitHub 拉取） | 首次运行 Stage 1 路径 B 或 Stage 3 前 |
 | [scripts/audit-cutouts.py](./scripts/audit-cutouts.py) | 自动化贴纸质检脚本（碎点 / 内部白洞 / 边缘截断） | Stage 3 必跑 |
 | [scripts/build-web.py](./scripts/build-web.py) | 按需 WebP + 64kbps AAC 极限压缩脚本 | Stage 5（仅用户确认发布时） |
 | [scripts/generate-poster.py](./scripts/generate-poster.py) | 复古圣诞明信片风格二维码海报生成器（`900 × 1200 px` 纯离线本地渲染） | Stage 5（部署出链接后自动生成） |
@@ -57,6 +58,8 @@ description: >-
 ## 5 阶段引导工作流（一步一确认）
 
 ### Stage 1 · 视觉底图准备与标准画幅检查（Gate 1 — 单独确认）
+> **首次资源检查**：如果本 Skill 是通过小红书 Red Skill 等纯文本渠道安装的，本地可能缺少 `resources/` 下的图片与配乐文件。首次执行 Stage 1（路径 B）或 Stage 3 前，先运行一次 `python3 scripts/fetch-assets.py`（全存在时自动跳过，缺失时自动从官方 GitHub 仓库补齐）。
+
 先判断用户是否已经提供了现成插画，按以下两条路径二选一执行，**在此停住等待用户确认后，再进入 Stage 2**（暂不输出拆层方案）：
 
 - **路径 A · 用户已提供原图**：
